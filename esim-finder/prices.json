@@ -1,23 +1,23 @@
 {
  "app": "esim-finder",
- "updatedAt": "2026-11-30T02:44:30.122191Z",
- "lastRunAt": "2026-11-30T02:44:30.122191Z",
- "okCount": 22,
+ "updatedAt": "2026-12-01T09:57:45.721817Z",
+ "lastRunAt": "2026-12-01T09:57:45.721817Z",
+ "okCount": 21,
  "targetCount": 24,
  "rates": {
   "source": "Frankfurter(ECB)",
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "perJPY": {
-   "USD": 0.0062679,
-   "HKD": 0.049067,
-   "EUR": 0.0057205,
-   "SGD": 0.0080842
+   "USD": 0.0062642,
+   "HKD": 0.049063,
+   "EUR": 0.0057501,
+   "SGD": 0.008091
   },
   "jpyPer": {
-   "USD": 159.5431,
-   "HKD": 20.3803,
-   "EUR": 174.8099,
-   "SGD": 123.6981
+   "USD": 159.6373,
+   "HKD": 20.382,
+   "EUR": 173.91,
+   "SGD": 123.5941
   }
  },
  "items": {
@@ -30,121 +30,121 @@
   "l2-12": {
    "price": 100,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "l2-60": {
    "price": 400,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "l2-15": {
    "price": 300,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "ls-30": {
    "price": 180,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "ls-24": {
    "price": 150,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "ls-40": {
    "price": 328,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "gs-20": {
    "price": 148.0,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "gs-10x2": {
    "price": 150.0,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "rf-y-10": {
    "price": 11.97,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "rf-y-20": {
    "price": 23.47,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "rf-y-30": {
    "price": 34.97,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "rf-y-50": {
    "price": 57.47,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "rf-y-100": {
    "price": 113.97,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "thr-17": {
    "price": 43.99,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "thr-34": {
    "price": 74.99,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "ubi-jp-60": {
    "price": 55.0,
    "cur": "USD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "bne-as-10": {
    "price": 26.99,
    "cur": "EUR",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "bne-as-20": {
    "price": 45.99,
    "cur": "EUR",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "bne-as-50": {
    "price": 59.99,
    "cur": "EUR",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "bne-as-100": {
    "price": 79.99,
    "cur": "EUR",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   },
   "chill-40": {
@@ -164,7 +164,7 @@
   "ban-10": {
    "price": 78.0,
    "cur": "HKD",
-   "checkedAt": "2026-11-30",
+   "checkedAt": "2026-12-01",
    "auto": true
   }
  },
@@ -172,9 +172,8 @@
  "report": {
   "l2-40": {
    "url": "https://shop.lucky2.com.hk/365days-cn-jp-kr-tw-mo-hk-data-40gb-unlimited-en",
-   "ok": true,
-   "price": 220,
-   "method": "text"
+   "ok": false,
+   "error": "https://shop.lucky2.com.hk/365days-cn-jp-kr-tw-mo-hk-data-40gb-unlimited-en: 取得失敗: HTTPError: HTTP Error 404: Not Found"
   },
   "l2-12": {
    "url": "https://shop.lucky2.com.hk/365days-50countries-hk-data-17gb-en",
@@ -324,7 +323,7 @@
      "Lucky2 [China, Japan, South Korea, Taiwa=23.0USD"
     ],
     "textPrices": [],
-    "textLen": 26009,
+    "textLen": 25988,
     "spa": [
      "Shopify"
     ]
@@ -356,7 +355,7 @@
      "Lucky2 [13 Countries/Regions] 365-Day 15=14.0USD"
     ],
     "textPrices": [],
-    "textLen": 25205,
+    "textLen": 25184,
     "spa": [
      "Shopify"
     ]
