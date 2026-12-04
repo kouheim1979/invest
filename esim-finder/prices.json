@@ -1,7 +1,7 @@
 {
  "app": "esim-finder",
- "updatedAt": "2026-12-03T21:00:27.073848Z",
- "lastRunAt": "2026-12-03T21:00:27.073848Z",
+ "updatedAt": "2026-12-04T10:40:20.276622Z",
+ "lastRunAt": "2026-12-04T10:40:20.276622Z",
  "okCount": 21,
  "targetCount": 24,
  "rates": {
@@ -323,7 +323,7 @@
      "Lucky2 [China, Japan, South Korea, Taiwa=23.0USD"
     ],
     "textPrices": [],
-    "textLen": 26008,
+    "textLen": 25987,
     "spa": [
      "Shopify"
     ]
@@ -355,7 +355,7 @@
      "Lucky2 [13 Countries/Regions] 365-Day 15=14.0USD"
     ],
     "textPrices": [],
-    "textLen": 25204,
+    "textLen": 25183,
     "spa": [
      "Shopify"
     ]
