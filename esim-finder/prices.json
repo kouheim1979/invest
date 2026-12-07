@@ -1,7 +1,7 @@
 {
  "app": "esim-finder",
- "updatedAt": "2026-12-06T02:22:26.088752Z",
- "lastRunAt": "2026-12-06T02:22:26.088752Z",
+ "updatedAt": "2026-12-07T02:35:37.239801Z",
+ "lastRunAt": "2026-12-07T02:35:37.239801Z",
  "okCount": 21,
  "targetCount": 24,
  "rates": {
@@ -30,121 +30,121 @@
   "l2-12": {
    "price": 100,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "l2-60": {
    "price": 400,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "l2-15": {
    "price": 300,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "ls-30": {
    "price": 180,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "ls-24": {
    "price": 150,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "ls-40": {
    "price": 328,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "gs-20": {
    "price": 148.0,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "gs-10x2": {
    "price": 150.0,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "rf-y-10": {
    "price": 11.97,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "rf-y-20": {
    "price": 23.47,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "rf-y-30": {
    "price": 34.97,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "rf-y-50": {
    "price": 57.47,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "rf-y-100": {
    "price": 113.97,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "thr-17": {
    "price": 43.99,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "thr-34": {
    "price": 74.99,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "ubi-jp-60": {
    "price": 55.0,
    "cur": "USD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "bne-as-10": {
    "price": 26.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "bne-as-20": {
    "price": 45.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "bne-as-50": {
    "price": 59.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "bne-as-100": {
    "price": 79.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   },
   "chill-40": {
@@ -164,7 +164,7 @@
   "ban-10": {
    "price": 78.0,
    "cur": "HKD",
-   "checkedAt": "2026-12-06",
+   "checkedAt": "2026-12-07",
    "auto": true
   }
  },
@@ -323,7 +323,7 @@
      "Lucky2 [China, Japan, South Korea, Taiwa=23.0USD"
     ],
     "textPrices": [],
-    "textLen": 26008,
+    "textLen": 25987,
     "spa": [
      "Shopify"
     ]
@@ -355,7 +355,7 @@
      "Lucky2 [13 Countries/Regions] 365-Day 15=14.0USD"
     ],
     "textPrices": [],
-    "textLen": 25204,
+    "textLen": 25183,
     "spa": [
      "Shopify"
     ]
