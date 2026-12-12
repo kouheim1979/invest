@@ -1,23 +1,23 @@
 {
  "app": "esim-finder",
- "updatedAt": "2026-12-11T10:55:44.999021Z",
- "lastRunAt": "2026-12-11T10:55:44.999021Z",
+ "updatedAt": "2026-12-12T11:11:04.989046Z",
+ "lastRunAt": "2026-12-12T11:11:04.989046Z",
  "okCount": 23,
  "targetCount": 24,
  "rates": {
   "source": "Frankfurter(ECB)",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "perJPY": {
-   "USD": 0.0062036,
-   "HKD": 0.048581,
-   "EUR": 0.0057149,
-   "SGD": 0.0080209
+   "USD": 0.0062034,
+   "HKD": 0.04859,
+   "EUR": 0.0057333,
+   "SGD": 0.0080404
   },
   "jpyPer": {
-   "USD": 161.1967,
-   "HKD": 20.5842,
-   "EUR": 174.9812,
-   "SGD": 124.6743
+   "USD": 161.2019,
+   "HKD": 20.5804,
+   "EUR": 174.4196,
+   "SGD": 124.3719
   }
  },
  "items": {
@@ -30,141 +30,141 @@
   "l2-12": {
    "price": 100,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "l2-60": {
    "price": 400,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "l2-15": {
    "price": 300,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "ls-30": {
    "price": 180,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "ls-24": {
    "price": 150,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "ls-40": {
    "price": 328,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "gs-20": {
    "price": 148.0,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "gs-10x2": {
    "price": 150.0,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "rf-y-10": {
-   "price": 11.97,
+   "price": 12.47,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "rf-y-20": {
-   "price": 23.47,
+   "price": 24.47,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "rf-y-30": {
-   "price": 34.97,
+   "price": 36.47,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "rf-y-50": {
-   "price": 57.47,
+   "price": 59.97,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "rf-y-100": {
-   "price": 113.97,
+   "price": 118.97,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "thr-17": {
    "price": 43.99,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "thr-34": {
    "price": 74.99,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "ubi-jp-60": {
    "price": 55.0,
    "cur": "USD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "bne-as-10": {
    "price": 26.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "bne-as-20": {
    "price": 45.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "bne-as-50": {
    "price": 59.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "bne-as-100": {
    "price": 79.99,
    "cur": "EUR",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   },
   "chill-40": {
    "price": 160,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true,
    "status": "caution"
   },
   "chill-12": {
    "price": 75,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true,
    "status": "caution"
   },
   "ban-10": {
    "price": 78.0,
    "cur": "HKD",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-12",
    "auto": true
   }
  },
@@ -232,32 +232,37 @@
   "rf-y-10": {
    "url": "https://www.getroamify.com/en/esim/asia-one-year/esim-asia-one-year-365days-10gb-all/",
    "ok": true,
-   "price": 11.97,
-   "method": "jsonld"
+   "price": 12.47,
+   "method": "jsonld",
+   "changedFrom": 11.97
   },
   "rf-y-20": {
    "url": "https://www.getroamify.com/en/esim/asia-one-year/esim-asia-one-year-365days-20gb-all/",
    "ok": true,
-   "price": 23.47,
-   "method": "jsonld"
+   "price": 24.47,
+   "method": "jsonld",
+   "changedFrom": 23.47
   },
   "rf-y-30": {
    "url": "https://www.getroamify.com/en/esim/asia-one-year/esim-asia-one-year-365days-30gb-all/",
    "ok": true,
-   "price": 34.97,
-   "method": "jsonld"
+   "price": 36.47,
+   "method": "jsonld",
+   "changedFrom": 34.97
   },
   "rf-y-50": {
    "url": "https://www.getroamify.com/en/esim/asia-one-year/esim-asia-one-year-365days-50gb-all/",
    "ok": true,
-   "price": 57.47,
-   "method": "jsonld"
+   "price": 59.97,
+   "method": "jsonld",
+   "changedFrom": 57.47
   },
   "rf-y-100": {
    "url": "https://www.getroamify.com/en/esim/asia-one-year/esim-asia-one-year-365days-100gb-all/",
    "ok": true,
-   "price": 113.97,
-   "method": "jsonld"
+   "price": 118.97,
+   "method": "jsonld",
+   "changedFrom": 113.97
   },
   "bne-as-10": {
    "url": "https://www.bnesim.com/plans/asia/",
