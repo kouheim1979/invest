@@ -1,8 +1,8 @@
 {
  "app": "esim-finder",
- "updatedAt": "2026-12-15T15:27:02.112286Z",
- "lastRunAt": "2026-12-15T15:27:02.112286Z",
- "okCount": 23,
+ "updatedAt": "2026-12-16T09:31:01.448329Z",
+ "lastRunAt": "2026-12-16T09:31:01.448329Z",
+ "okCount": 22,
  "targetCount": 24,
  "rates": {
   "source": "Frankfurter(ECB)",
@@ -177,9 +177,21 @@
   },
   "l2-12": {
    "url": "https://shop.lucky2.com.hk/365days-50countries-hk-data-17gb-en",
-   "ok": true,
-   "price": 100,
-   "method": "text"
+   "ok": false,
+   "error": "jsonld: 価格が見つからない / meta: 価格が見つからない / text: 候補が複数あり判断できない: 110, 120, 220, 300, 400, 3.83, 8",
+   "debug": {
+    "ldTypes": [],
+    "ldOffers": [],
+    "textPrices": [
+     "GB-∞ + 香港數據 5GB 365天 | 50國 漫遊數據 12GB-∞ + 香港數據 5GB HK$110.0 HK$120.0 ",
+     "數據 5GB 365天 | 50國 漫遊數據 12GB-∞ + 香港數據 5GB HK$110.0 HK$120.0 HK$110.0 ",
+     "5天 | 50國 漫遊數據 12GB-∞ + 香港數據 5GB HK$110.0 HK$120.0 HK$110.0 HK$120.0 ",
+     "漫遊數據 12GB-∞ + 香港數據 5GB HK$110.0 HK$120.0 HK$110.0 HK$120.0 365天 | 50",
+     "0 (GMT+8)啟動 eSIM 的啟動QR碼 將於 服務啟用日當天寄至您的電子郵件 。 啟動日期 HK$110.0 HK$120.0 "
+    ],
+    "textLen": 3515,
+    "spa": []
+   }
   },
   "l2-60": {
    "url": "https://shop.lucky2.com.hk/365days-20regions-roaming-60gb-hk-20gb-en",
