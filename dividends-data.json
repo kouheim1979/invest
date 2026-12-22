@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:30:19.063954+00:00",
+  "updatedAt": "2026-12-22T02:44:03.307499+00:00",
   "series": {
     "1820.T": {
       "symbol": "1820.T",
@@ -3306,6 +3306,107 @@
       }
     }
   },
-  "failures": {},
+  "failures": {
+    "1820.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2193.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2685.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2811.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2928.S": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "3289.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "3395.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "4755.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "4801.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "5726.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6594.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6723.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6819.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6841.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6902.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "7545.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "7590.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "7606.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "7974.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "8173.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "8267.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "8306.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "8316.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "8604.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "9434.T": {
+      "checkedAt": "2026-12-22T02:44:03.307499+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    }
+  },
   "coverage": "Published annual history only. Not personal dividend receipts. Missing values are null."
 }
