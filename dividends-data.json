@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T01:28:15.422998+00:00",
+  "updatedAt": "2026-12-24T01:33:23.860046+00:00",
   "series": {
     "1820.T": {
       "symbol": "1820.T",
@@ -2138,7 +2138,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/7590.T/dividend",
-      "checkedAt": "2026-12-23T01:28:25.057287+00:00",
+      "checkedAt": "2026-12-24T01:33:43.888753+00:00",
       "years": [
         {
           "period": "2017-01",
@@ -2271,7 +2271,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/7606.T/dividend",
-      "checkedAt": "2026-12-23T01:28:25.126256+00:00",
+      "checkedAt": "2026-12-24T01:33:43.879538+00:00",
       "years": [
         {
           "period": "2017-03",
@@ -2404,7 +2404,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/7974.T/dividend",
-      "checkedAt": "2026-12-23T01:28:26.099176+00:00",
+      "checkedAt": "2026-12-24T01:33:45.237917+00:00",
       "years": [
         {
           "period": "2017-03",
@@ -2537,7 +2537,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/8173.T/dividend",
-      "checkedAt": "2026-12-23T01:28:26.290348+00:00",
+      "checkedAt": "2026-12-24T01:33:45.317185+00:00",
       "years": [
         {
           "period": "2017-03",
@@ -2670,7 +2670,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/8267.T/dividend",
-      "checkedAt": "2026-12-23T01:28:26.991717+00:00",
+      "checkedAt": "2026-12-24T01:33:46.456641+00:00",
       "years": [
         {
           "period": "2017-02",
@@ -2803,7 +2803,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/8306.T/dividend",
-      "checkedAt": "2026-12-23T01:28:27.360017+00:00",
+      "checkedAt": "2026-12-24T01:33:46.848718+00:00",
       "years": [
         {
           "period": "2017-03",
@@ -2936,7 +2936,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/8316.T/dividend",
-      "checkedAt": "2026-12-23T01:28:28.010920+00:00",
+      "checkedAt": "2026-12-24T01:33:47.846654+00:00",
       "years": [
         {
           "period": "2017-03",
@@ -3069,7 +3069,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/8604.T/dividend",
-      "checkedAt": "2026-12-23T01:28:28.258462+00:00",
+      "checkedAt": "2026-12-24T01:33:48.189768+00:00",
       "years": [
         {
           "period": "2017-03",
@@ -3202,7 +3202,7 @@
       "adjustment": "source-split-adjusted",
       "source": "Yahoo!ファイナンス",
       "sourceUrl": "https://finance.yahoo.co.jp/quote/9434.T/dividend",
-      "checkedAt": "2026-12-23T01:28:28.958095+00:00",
+      "checkedAt": "2026-12-24T01:33:49.123384+00:00",
       "years": [
         {
           "period": "2019-03",
@@ -3306,6 +3306,71 @@
       }
     }
   },
-  "failures": {},
+  "failures": {
+    "1820.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2193.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2685.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2811.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "2928.S": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "3289.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "3395.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "4755.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "4801.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "5726.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6594.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6723.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6819.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6841.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "6902.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    "7545.T": {
+      "checkedAt": "2026-12-24T01:33:23.860046+00:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    }
+  },
   "coverage": "Published annual history only. Not personal dividend receipts. Missing values are null."
 }
